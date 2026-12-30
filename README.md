@@ -1,7 +1,5 @@
 # A-Certain-Trek-To-Hell
 
-# A-Certain-Trek-To-Hell
-
 Blender..
 
 ---
